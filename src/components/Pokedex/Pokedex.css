@@ -1,0 +1,16 @@
+.poke__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    list-style: none;
+    align-items: center;
+}
+.poke__card {
+    background-color: #fff;
+    font-size: 1.2rem;
+    padding: 1.5rem 2.5rem;
+    border-radius: 8px;
+    text-align: center;
+    width: 100px;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 3);
+}
